@@ -4,6 +4,12 @@
 
 A responsive profile card that brings my technical skills, competitive programming profiles, and contact links together. Click the portrait to visit my portfolio, or press **Ctrl + K** (**⌘ + K** on Mac) and type `git` to find my GitHub profile.
 
+## Demo
+
+[![Particles follow the pointer, the theme changes in a circular reveal, and the command palette filters for GitHub](docs/screenshots/demo.gif)](https://programmer765.github.io/avefold-assignment/)
+
+## Screenshots
+
 | Light theme | Dark theme |
 | :---: | :---: |
 | [![Light profile card with a teal particle background](docs/screenshots/light.png)](docs/screenshots/light.png) | [![Dark profile card with a deep blue background and glowing particles](docs/screenshots/dark.png)](docs/screenshots/dark.png) |
